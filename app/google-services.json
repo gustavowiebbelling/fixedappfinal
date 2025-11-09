@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88234847827",
+    "project_id": "fixedapp-ae15b",
+    "storage_bucket": "fixedapp-ae15b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88234847827:android:7c07e919d16ed3e584a0a6",
+        "android_client_info": {
+          "package_name": "com.example.fixedapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQs6IVCurkuxD_X1UU41PamBkEcx6JpD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

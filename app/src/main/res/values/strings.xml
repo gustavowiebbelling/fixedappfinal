@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">FixedApp</string>
+    <string name="google_maps_api_key">AIzaSyCr8bmAXfqdA12edDoX_m3KkZOTFp0B2q4</string>
+    <string-array name="service_types">
+        <item>Carpintaria</item>
+        <item>Obras e Reformas</item>
+        <item>Engenharia Civil</item>
+        <item>Arquitetura</item>
+        <item>Serviços Elétricos</item>
+        <item>Encanador</item>
+        <item>Marcenaria</item>
+        <item>Pedreiro</item>
+        <item>Pintura</item>
+        <item>Jardinagem</item>
+        <item>Limpeza e Diarista</item>
+        <item>Design de Interiores</item>
+        <item>Frete e Mudanças</item>
+        <item>Técnico de Informática</item>
+        <item>Assistência de Celular</item>
+    </string-array>
+
+</resources>
+
