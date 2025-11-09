@@ -20,8 +20,8 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.example.fixedapp.service.Job;
 import com.example.fixedapp.MainActivity;
+import com.example.fixedapp.service.Job;
 import com.example.fixedapp.R;
 import com.google.android.gms.location.FusedLocationProviderClient;
 import com.google.android.gms.location.LocationServices;
